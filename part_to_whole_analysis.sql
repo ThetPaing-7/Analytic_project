@@ -15,4 +15,3 @@ CONCAT(ROUND((total_sales / SUM(total_sales) OVER()) * 100,1),'%')
 FROM category_sales
 
 
-
