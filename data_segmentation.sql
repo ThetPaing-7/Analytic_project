@@ -53,4 +53,4 @@ END as customer_type
 FROM customer_segmentation
 )
 GROUP BY customer_type
-ORDER BY customer_type
+ORDER BY customer_type 
